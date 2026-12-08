@@ -1,0 +1,16 @@
+# Allowlist: ignore everything, then un-ignore only the files to track.
+/*
+!.gitignore
+!run_processor.py
+!EventBuilder_Calibrator.py
+
+# Notebooks
+!JupyterNotebooks/
+JupyterNotebooks/*
+!JupyterNotebooks/*.ipynb
+JupyterNotebooks/Untitled.ipynb
+
+# Never track these anywhere
+.ipynb_checkpoints/
+.DS_Store
+__pycache__/
